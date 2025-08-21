@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#FFB6B9"          # salmão pastel (destaques, botões)
+backgroundColor = "#0f0f1bff"       # fundo escuro
+secondaryBackgroundColor = "#40407A"  # sidebar em lilás escuro
+textColor = "#f8cdd8ff"             # texto rosinha
+font = "sans serif"
